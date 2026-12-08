@@ -111,7 +111,7 @@ jupyter notebook torrevieja_analysis.ipynb
 
 ### Licencia
 
-PENDIENTE.
+Código bajo licencia [MIT](LICENSE). Los datos de `data/` mantienen la licencia de sus fuentes: INE, GVA y OpenStreetMap (© colaboradores de OpenStreetMap, ODbL).
 
 ---
 
@@ -222,4 +222,4 @@ jupyter notebook torrevieja_analysis.ipynb
 
 ### License
 
-PENDING.
+Code released under the [MIT License](LICENSE). The data in `data/` keeps the license of its sources: INE, GVA and OpenStreetMap (© OpenStreetMap contributors, ODbL).
