@@ -107,10 +107,7 @@ jupyter notebook torrevieja_analysis.ipynb
 
 ### Autoría
 
-Trabajo en equipo para la práctica 3 de la asignatura *Minería de Datos* del Máster Universitario en Ciencia de Datos (Universidad de Alicante), 2026:
-
-- **Lucila Vázquez Soriano**
-- **PENDIENTE**: nombres completos del resto del equipo, con su permiso para publicar.
+**Lucila Vázquez Soriano**. Práctica 3 de la asignatura *Minería de Datos* del Máster Universitario en Ciencia de Datos (Universidad de Alicante), 2026, realizada en equipo.
 
 ### Licencia
 
@@ -221,10 +218,7 @@ jupyter notebook torrevieja_analysis.ipynb
 
 ### Authors
 
-Team project for assignment 3 of the *Data Mining* course, MSc in Data Science (University of Alicante), 2026:
-
-- **Lucila Vázquez Soriano**
-- **PENDING**: full names of the other team members, with their permission to publish.
+**Lucila Vázquez Soriano**. Assignment 3 of the *Data Mining* course, MSc in Data Science (University of Alicante), 2026, carried out as a team project.
 
 ### License
 
